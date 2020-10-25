@@ -13,8 +13,12 @@ Los hechizos son cartas con efecto que se activan al momento de invocarlas.
 Todas las cartas requieren que el usuario tenga suficiente mana para activarlas/invocarlas, el máximo de mana serán 1000 y se regenera un 25% cada turno.
 
 ***
+## b. Diagrama de clases
+
 [[https://github.com/LuisDiego10/MONSTER-TECG-/blob/main/Diagrama%20proyecto%20%20Monster%20TECG.png]]
-## b. Diagrama de clases en formato JPEG o PNG
+
+***
+
 ## c. Diagrama de arquitectura en formato JPEG o PNG.
 ## d. Descripción de las estructuras de datos desarrolladas.
 ## e. Descripción detallada de los algoritmos desarrollados.
