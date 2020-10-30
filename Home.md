@@ -15,7 +15,8 @@ Todas las cartas requieren que el usuario tenga suficiente mana para activarlas/
 ***
 ## b. Diagrama de clases
 
-[[https://github.com/LuisDiego10/MONSTER-TECG-/blob/main/Diagrama%20proyecto%20%20Monster%20TECG.png]]
+[[https://github.com/LuisDiego10/MONSTER-TECG-/blob/main/Diagrama%20proyecto%20%20Monster%20TECG%20.png
+]]
 
 ***
 
