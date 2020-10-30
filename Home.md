@@ -21,7 +21,12 @@ Todas las cartas requieren que el usuario tenga suficiente mana para activarlas/
 
 ## c. Diagrama de arquitectura en formato JPEG o PNG.
 ## d. Descripción de las estructuras de datos desarrolladas.
-### Listas Circulares Doblemente Enlazadas
+### d.1 Listas Doblemente Enlazadas
+Esta lista es utilizada
+### d.2 Listas Circulares Doblemente Enlazadas
+Esta lista es utilizada
+### d.3 Pila
+Esta lista es utilizada
 ## e. Descripción detallada de los algoritmos desarrollados.
 ## f. Lecciones aprendidas, donde se describan los retos enfrentados por el equipo y la sugerencia de cómo gestionarlos en el futuro.
  
