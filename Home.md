@@ -27,11 +27,6 @@ Debido a esta estructura de nodos, se permite recorrer la lista en cualquier dir
 ### d.2 Listas Circulares Doblemente Enlazadas
 Una estructura muy similar a la anterior son las Listas Circular Doblemente Enlazadas. En una lista enlazada doblemente circular, cada nodo tiene dos enlaces, similares a los de la lista doblemente enlazada, excepto que el enlace anterior del primer nodo apunta al último y el enlace siguiente del último nodo, apunta al primero. Este tipo de estructura de datos será utilizada para la elaboración del Mano de Cartas en "MONSTERTEG!" por las ventajas que presenta y su nodos especiales, permite acceder a cualquiera de las cartas cuando sea necesario.
 ### d.3 Pila
-^
-Una pila es un tipo especial de lista abierta en la que sólo se pueden insertar y eliminar nodos en uno de los extremos de la lista. Estas operaciones se conocen como "push" y "pop", respectivamente "empujar" y "tirar". Además, las escrituras de datos siempre son inserciones de nodos, y las lecturas siempre eliminan el nodo leído.
-
-Estas características implican un comportamiento de lista LIFO (Last In First Out), el último en entrar es el primero en salir.
-^
 Una pila es un tipo especial de lista abierta en la que sólo se pueden insertar y eliminar nodos en uno de los extremos de la lista. Estas operaciones se conocen como "push" y "pop", respectivamente "empujar" y "tirar". Además, las escrituras de datos siempre son inserciones de nodos, y las lecturas siempre eliminan el nodo leído.
 Estas características implican un comportamiento de lista LIFO (Last In First Out), el último en entrar es el primero en salir. Esta característica permite que sea la mejor opción para implementarla en el Deck de "MONSTERTECG!" ya que este se manejará como una pila de cartas de una longitud máxima de 16 donde la ultima carta en entrar es la primera en salir.  
 ## e. Descripción detallada de los algoritmos desarrollados.
