@@ -16,11 +16,11 @@ Todas las cartas requieren que el usuario tenga suficiente mana para activarlas/
 ## b. Diagrama de clases
 
 [[https://github.com/LuisDiego10/MONSTER-TECG-/blob/main/resources/Images/Diagrama%20proyecto%20%20Monster%20TECG%20.png]]
-
 ***
-
 ## c. Diagrama de arquitectura en formato JPEG o PNG.
 ## d. Descripción de las estructuras de datos desarrolladas.
+###d.0 Arrays
+Un array Java es una estructura de datos que nos permite almacenar una lista de datos de un mismo tipo. Esta es una estructura de datos simple de programar, por lo que presenta ventajas en cuanto a la utilización de métodos para realizar distintas tareas. Si bien es cierto esta estructura de datos no es la opción más eficiente para algunas tareas ya que son más lentos y presenta problemas con respecto a la memoria. En "MONSTERTECG!" será utilizada como una forma simple para almacenar datos temporales y que no requieren mucha memoria y de esta forma hacer más sencillo el trabajo en ellas. El Array "table" será utilizado para almacenar las cartas que se encuentran en juego y presenta una longitud de 6 por lo que no consumen muchos recursos.   
 ### d.1 Listas Doblemente Enlazadas
 Es una estructura de datos que consiste en una lista lineal en la que cada nodo (Los nodos son puntos de unión o intersección de elementos) tiene dos enlaces, uno al nodo siguiente, y otro al anterior. Las listas doblemente enlazadas no necesitan un nodo especial para acceder a ellas, pueden recorrerse en ambos sentidos a partir de cualquier nodo, esto es porque a partir de cualquier nodo, siempre es posible alcanzar cualquier nodo de la lista, hasta que se llega a uno de los extremos.
 Debido a esta estructura de nodos, se permite recorrer la lista en cualquier dirección (hacia adelante o hacia atrás) por lo que presenta algunas ventajas con respecto a otras opciones. Para "MONSTERTECG!" es necesario la realización de un historial de jugadas donde se deben almacenar todos lo sucedido en turnos anteriores con detalle, ya acceder a ellos directamente.
@@ -28,7 +28,12 @@ Debido a esta estructura de nodos, se permite recorrer la lista en cualquier dir
 Una estructura muy similar a la anterior son las Listas Circular Doblemente Enlazadas. En una lista enlazada doblemente circular, cada nodo tiene dos enlaces, similares a los de la lista doblemente enlazada, excepto que el enlace anterior del primer nodo apunta al último y el enlace siguiente del último nodo, apunta al primero. Este tipo de estructura de datos será utilizada para la elaboración del Mano de Cartas en "MONSTERTEG!" por las ventajas que presenta y su nodos especiales, permite acceder a cualquiera de las cartas cuando sea necesario.
 ### d.3 Pila
 Una pila es un tipo especial de lista abierta en la que sólo se pueden insertar y eliminar nodos en uno de los extremos de la lista. Estas operaciones se conocen como "push" y "pop", respectivamente "empujar" y "tirar". Además, las escrituras de datos siempre son inserciones de nodos, y las lecturas siempre eliminan el nodo leído.
-Estas características implican un comportamiento de lista LIFO (Last In First Out), el último en entrar es el primero en salir. Esta característica permite que sea la mejor opción para implementarla en el Deck de "MONSTERTECG!" ya que este se manejará como una pila de cartas de una longitud máxima de 16 donde la ultima carta en entrar es la primera en salir, cualidad típica en los juegos de cartas tradicionales.  
+Estas características implican un comportamiento de lista LIFO (Last In First Out), el último en entrar es el primero en salir. Esta característica permite que sea la mejor opción para implementarla en el Deck de "MONSTERTECG!" ya que este se manejará como una pila de cartas de una longitud máxima de 16 donde la ultima carta en entrar es la primera en salir, cualidad típica en los juegos de cartas tradicionales. 
 ## e. Descripción detallada de los algoritmos desarrollados.
-## f. Lecciones aprendidas, donde se describan los retos enfrentados por el equipo y la sugerencia de cómo gestionarlos en el futuro.
- 
+## f. Implementaciones externas
+### Json
+### Jackson 
+### Log4J
+### GitHub
+### Lucichard 
+## g. Lecciones aprendidas, donde se describan los retos enfrentados por el equipo y la sugerencia de cómo gestionarlos en el futuro.
