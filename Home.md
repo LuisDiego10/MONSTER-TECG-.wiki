@@ -45,8 +45,13 @@ La randomización es una forma muy utilizada en las ciencias de programación pa
 ## e.2 Algoritmo para la transmisión de mensajes a través del JSON
 ## f. Implementaciones externas
 ### JSON
-### Jackson 
+Json es una API en Java la cual se utiliza para convertir objetos de Java a Json (una serialización) o también de Json a Java (una deserialización). En esta clase, se representa un tipo de dato simple como lo son los Integers, Strings, Double, entre otros. En esta ocasión, se utiliza para almacenar y extraer los datos de las cartas como su nombre, el costo de maná y su efecto. Algunas ventajas es que es mucho más fácil de leer que XML, se parsea bastante rápido, es muy ligero en las transmisiones, entre otras.
+### Jackson
+Jackson es una librería java que permite convertir clases a texto JSON y viceversa. Su funcionalidad es muy similar a Json, sin embargo, cuando hay clases hijas, padres, interfaces o poliformismo es más sencillo utilizar Jackson al registrar previamente la jerarquía de clases. Se utiliza para serializar y deserializar la clase que contiene los datos.
 ### Log4J
+Log4j es una biblioteca que permite a los desarrolladores escribir mensajes de registro cuyo propósito es dejar constancia en una determinada transacción en tiempo de ejecución. Fue uno de los primeros frameworks de log y hoy en día es uno de los más utilizados. En esta ocasión, ayuda a capturar y redactar errores que se lleguen a generar durante la ejecución del programa.
 ### GitHub
-### Lucichard 
+Github es un sistema de gestión de proyectos y control de versiones de código, una plataforma de red social diseñada para desarrolladores. Permite la contribución de un proyecto entre diferentes personas al mismo tiempo al poder modificar, quitar, agregar líneas de código simultáneamente. Se utiliza en este proyecto para planificar y realizar un seguimiento del trabajo, además que permite el trabajo en conjunto de una manera realmente sencilla y cómoda.
+### Lucichard
+Lucidchart es una herramienta de diagramación que permite colaborar en tiempo real, además de crear diagramas de flujo, organigramas, esquemas de sitios web, diseños UML, mapas mentales, entre otras muchas otras funciones de una manera fácil de comprender y de crear. En esta ocasión, se utilizó para crear los diagramas de clases basados en UML y para la creación del diagrama de arquitectura
 ## g. Lecciones aprendidas, donde se describan los retos enfrentados por el equipo y la sugerencia de cómo gestionarlos en el futuro.
