@@ -18,6 +18,9 @@ Todas las cartas requieren que el usuario tenga suficiente mana para activarlas/
 [[https://github.com/LuisDiego10/MONSTER-TECG-/blob/main/resources/Images/Diagrama%20proyecto%20%20Monster%20TECG%20.png]]
 ***
 ## c. Diagrama de arquitectura en formato JPEG o PNG.
+[[https://github.com/LuisDiego10/MONSTER-TECG-/blob/main/resources/Images/Diagrama%20de%20Arquitectura.png]]
+***
+
 ## d. Descripción de las estructuras de datos desarrolladas.
 ### d.0 Arrays
 Un array Java es una estructura de datos que nos permite almacenar una lista de datos de un mismo tipo. Esta es una estructura de datos simple de programar, por lo que presenta ventajas en cuanto a la utilización de métodos para realizar distintas tareas. Si bien es cierto esta estructura de datos no es la opción más eficiente para algunas tareas ya que son más lentos y presenta problemas con respecto a la memoria. En "MONSTERTECG!" será utilizada como una forma simple para almacenar datos temporales y que no requieren mucha memoria y de esta forma hacer más sencillo el trabajo en ellas. El Array "table" será utilizado para almacenar las cartas que se encuentran en juego y presenta una longitud de 6 por lo que no consumen muchos recursos.   
