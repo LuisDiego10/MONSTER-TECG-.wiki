@@ -43,6 +43,7 @@ Esta este tipo de patrón presenta distintas ventajas, por ejemplo:
 *Principio abierto/cerrado, permite incorporar nuevos tipos de objetos em el programa sin descomponer el código de cliente existente.
 Por estas razones el patrón de diseño "Factory" ya que este se encarga de la serialización y deserialización masiva de datos a través de un método que incorpora el Jackson, además se encarga de la creación de objetos que se transmiten al JSON, también es utilizado para realizar la randomización de las cartas que se almacenan en el deck a través de un algoritmo creado con este objetivo.
  #### e.0.2 Observer
+Se uso una modalidad del observer llamada lister, que se encarga de mantener el Socket en escucha siempre y mandar todos los mensajes obtenidos al clientes, el cual se encargaria de procesarlo.
 ## e.1 Algoritmo para la asignación de cartas aleatorias para cada uno de los jugadores
 La randomización es una forma muy utilizada en las ciencias de programación para asignar características, creación de objetos, agregar elementos todo de manera aleatoria, lo que permite la simplificación de los procesos. Para "MONSTERTECG!" se requiere la asignación de cartas de forma aleatoria, por lo que se implementó un método de aleatoriedad llamado "RandomDeck" que se encarga de asignar cartas de forma aleatoria al deck de cada participante. Esto utilizando un ciclo muy popular en programación llamado for y el método de randInt.
 ## e.2 Algoritmo para la transmisión de mensajes a través del JSON
